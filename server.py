@@ -23,7 +23,7 @@ load_dotenv()
 mcp = FastMCP("Toggl Track")
 
 # Toggl Track API configuration
-TOGGL_API_BASE = "https://api.track.toggl.com/api/v9"
+TOGGL_API_BASE = os.getenv("TOGGL_API_BASE", "https://api.track.toggl.com/api/v9")
 
 
 class TogglClient:

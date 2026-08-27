@@ -106,6 +106,16 @@ Set your API token:
 export TOGGL_API_TOKEN="your_api_token_here"
 ```
 
+### Using a Different API Endpoint
+
+By default the server talks to `https://api.track.toggl.com/api/v9`. Set `TOGGL_API_BASE` to point it at a Toggl-compatible API instead, such as a self-hosted [OpenTickly](https://opentoggl.com/) instance:
+
+```bash
+export TOGGL_API_BASE="https://toggl.example.com/api/v9"
+```
+
+This also works from a `.env` file or the `env` block of your Claude Desktop config. Leave it unset to use Toggl Track.
+
 ### Testing with MCP Inspector
 
 ```bash

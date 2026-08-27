@@ -13,14 +13,14 @@ from datetime import datetime, timedelta
 import aiohttp
 import asyncio
 from dotenv import load_dotenv
-from mcp.server.fastmcp import FastMCP
-from mcp.server.fastmcp.prompts import base
+from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.prompts import base
 
 # Load environment variables from .env file
 load_dotenv()
 
 # Create the MCP server
-mcp = FastMCP("Toggl Track")
+mcp = MCPServer("Toggl Track")
 
 # Toggl Track API configuration
 TOGGL_API_BASE = "https://api.track.toggl.com/api/v9"
